@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! My name Erlis and I'm CS student, from Albania.</h2>
+<!-- <h2 data-importer="text" align="left">Hi 👋! My name is Erlis and I'm a CS student, from Albania.</h2> -->
 
 ```text
 * ------------------------------------------------------------------------ *
